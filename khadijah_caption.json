@@ -1,0 +1,228 @@
+{
+ "default_topic": "quran",
+ "topics": {
+  "quran": {
+   "keywords": [],
+   "seo": "understanding the Quran",
+   "tags": [
+    "#quran",
+    "#quranreflection",
+    "#tafsir",
+    "#understandquran"
+   ],
+   "hooks": [
+    "Read this verse slowly 📖",
+    "Have you reflected on this verse? 🌙"
+   ]
+  },
+  "arabic": {
+   "keywords": [],
+   "seo": "Quranic Arabic",
+   "tags": [
+    "#learnarabic",
+    "#quranicarabic",
+    "#arabicwords",
+    "#quran"
+   ],
+   "hooks": [
+    "One Arabic word that will change your prayer 📖",
+    "The meaning hidden in this word ✨"
+   ]
+  },
+  "acting": {
+   "keywords": [],
+   "seo": "living by the Quran",
+   "tags": [
+    "#quran",
+    "#livethequran",
+    "#tafsir",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Don't just read it, live it 🌿",
+    "A verse to act on today 📖"
+   ]
+  },
+  "dua": {
+   "keywords": [],
+   "seo": "duas from the Quran",
+   "tags": [
+    "#quranicduas",
+    "#dua",
+    "#quran",
+    "#tafsir"
+   ],
+   "hooks": [
+    "A Quranic dua to memorise today 🤲",
+    "The dua of the prophets 🌙"
+   ]
+  },
+  "dhikr": {
+   "keywords": [],
+   "seo": "remembrance of Allah in the Quran",
+   "tags": [
+    "#dhikr",
+    "#quran",
+    "#remembrance",
+    "#tafsir"
+   ],
+   "hooks": [
+    "Remember Him often ✨",
+    "The Quran's cure for a heavy heart 🌙"
+   ]
+  },
+  "hope": {
+   "keywords": [],
+   "seo": "hope from the Quran",
+   "tags": [
+    "#hope",
+    "#quran",
+    "#quranreflection",
+    "#tafsir"
+   ],
+   "hooks": [
+    "Allah has not left you 🤍",
+    "A verse full of hope 🌙"
+   ]
+  },
+  "patience": {
+   "keywords": [],
+   "seo": "patience in the Quran",
+   "tags": [
+    "#sabr",
+    "#quran",
+    "#patience",
+    "#tafsir"
+   ],
+   "hooks": [
+    "The reward that has no limit 🌿",
+    "For the one being tested right now 🤍"
+   ]
+  },
+  "gratitude": {
+   "keywords": [],
+   "seo": "gratitude in the Quran",
+   "tags": [
+    "#shukr",
+    "#quran",
+    "#gratitude",
+    "#tafsir"
+   ],
+   "hooks": [
+    "Can you count them? 🌿",
+    "Say Alhamdulillah for this ✨"
+   ]
+  },
+  "sincerity": {
+   "keywords": [],
+   "seo": "sincerity in the Quran",
+   "tags": [
+    "#ikhlas",
+    "#quran",
+    "#sincerity",
+    "#tafsir"
+   ],
+   "hooks": [
+    "Only for Allah 🤍",
+    "No thanks needed 🌿"
+   ]
+  },
+  "names": {
+   "keywords": [],
+   "seo": "the greatness of Allah in the Quran",
+   "tags": [
+    "#quran",
+    "#allah",
+    "#tafsir",
+    "#quranreflection"
+   ],
+   "hooks": [
+    "The ocean would run dry 🌊",
+    "A verse about Allah's greatness ✨"
+   ]
+  },
+  "justice": {
+   "keywords": [],
+   "seo": "justice in the Quran",
+   "tags": [
+    "#justice",
+    "#quran",
+    "#tafsir",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Keep the balance ⚖️",
+    "Justice in every small thing 📖"
+   ]
+  },
+  "akhirah": {
+   "keywords": [],
+   "seo": "the Hereafter in the Quran",
+   "tags": [
+    "#akhirah",
+    "#quran",
+    "#tafsir",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Everything will end, except this 🌙",
+    "Build what lasts 🤍"
+   ]
+  }
+ },
+ "niche_tags": [
+  "#quran",
+  "#learnarabic",
+  "#tafsir",
+  "#ahlussunnah",
+  "#quranicarabic"
+ ],
+ "kinds": {
+  "verse": {
+   "niche_tags": [
+    "#quran",
+    "#tafsir",
+    "#quranreflection",
+    "#ahlussunnah",
+    "#understandquran"
+   ],
+   "seo_templates": [
+    "Understand the Quran: {author} on {seo}, explained simply from the classical tafsir.",
+    "Quran reflection: what {author} teaches about {seo}, in one minute.",
+    "Tafsir made easy: {author} on {seo}, the Ahl al-Sunnah way."
+   ],
+   "hooks": [
+    "A verse to read slowly today 📖",
+    "Let this verse speak to your heart 🌙"
+   ]
+  },
+  "word": {
+   "niche_tags": [
+    "#learnarabic",
+    "#quranicarabic",
+    "#quran",
+    "#arabicwords",
+    "#tafsir"
+   ],
+   "seo_templates": [
+    "Quranic Arabic in one minute: the meaning behind {author}, on {seo}.",
+    "Learn one Quran word today: {author}, explained simply.",
+    "Understand the Quran word by word: {author} on {seo}."
+   ],
+   "hooks": [
+    "One Arabic word, a whole new meaning ✨",
+    "Learn a Quran word in 60 seconds 📖"
+   ]
+  }
+ },
+ "ctas": [
+  "📌 Save this and recite the verse today.",
+  "💬 Share your answer below, I read every comment 🤍",
+  "📤 Send this to someone learning the Quran."
+ ],
+ "follows": [
+  "Follow Khadijah Rahman to understand the Qur'an, one verse at a time 📖",
+  "Follow for Quran meanings and Arabic words, the Ahl al-Sunnah way 🤍",
+  "Follow for a daily verse explained simply ✨"
+ ]
+}
